@@ -10,7 +10,7 @@ const customNavItems = [
 ];
 
 const Customized = () => {
-  return <LimelightNav className="bg-black/50 absolute bottom-0 dark:bg-card/50 rounded-xl" items={customNavItems} />;
+  return <LimelightNav className="!bg-[#192433] absolute bottom-0 dark:bg-card/50 rounded-xl" items={customNavItems} />;
 };
 
 export { Customized };

@@ -37,33 +37,33 @@ All colors MUST be HSL.
 
     --border: 0 0% 90%;
     --input: 0 0% 95%;
-    --ring: 344 78% 47%;
+    --ring: 210 100% 45%;
 
     --radius: 0.75rem;
 
     /* Sidebar Colors */
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 0 0% 43%;
-    --sidebar-primary: 344 78% 47%;
+    --sidebar-primary: 210 100% 45%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 0 0% 96%;
     --sidebar-accent-foreground: 0 0% 43%;
     --sidebar-border: 0 0% 90%;
-    --sidebar-ring: 344 78% 47%;
+    --sidebar-ring: 210 100% 45%;
 
     /* Dashboard Specific Colors */
-    --pharma-gray: 180 1% 44%;
-    --pharma-pink: 344 78% 47%;
+    --pharma-gray: 215 16% 47%;
+    --pharma-blue: 210 100% 45%;
     --dashboard-bg: 0 0% 98%;
     
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(var(--pharma-pink)), hsl(var(--pharma-pink) / 0.8));
+    --gradient-primary: linear-gradient(135deg, hsl(var(--pharma-blue)), hsl(var(--pharma-blue) / 0.8));
     --gradient-secondary: linear-gradient(135deg, hsl(var(--pharma-gray)), hsl(var(--pharma-gray) / 0.8));
     --gradient-card: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 99%));
     
     /* Shadows */
     --shadow-card: 0 4px 20px hsl(var(--pharma-gray) / 0.1);
-    --shadow-hover: 0 8px 30px hsl(var(--pharma-pink) / 0.2);
+    --shadow-hover: 0 8px 30px hsl(var(--pharma-blue) / 0.2);
   }
 
   .dark {
@@ -118,15 +118,15 @@ All colors MUST be HSL.
 @layer components {
   /* Dashboard specific components */
   .dashboard-card {
-    @apply cursor-pointer bg-card border border-border rounded-lg p-6 shadow-[var(--shadow-card)] transition-all duration-300 hover:border-pink-300/80 hover:shadow-xl;
+    @apply cursor-pointer bg-card border border-border rounded-lg p-6 shadow-[var(--shadow-card)] transition-all duration-300 hover:border-blue-300/80 hover:shadow-xl;
   }
   
   .pharma-title {
-    color: #00dcff;
+    color: #0066cc;
   }
   
   .pharma-subtitle {
-    color: #00dcff;
+    color: #0066cc;
   }
   
   .menu-item {
@@ -186,5 +186,5 @@ body {
 }
 
 body .text-primary {
-  color: #00a2ff !important;
+  color: #0066cc !important;
 }

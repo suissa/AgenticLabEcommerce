@@ -67,7 +67,7 @@ export default {
 				},
 				pharma: {
 					gray: 'hsl(var(--pharma-gray))',
-					pink: 'hsl(var(--pharma-pink))'
+					blue: 'hsl(var(--pharma-blue))'
 				}
 			},
 			borderRadius: {
