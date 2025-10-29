@@ -15,9 +15,9 @@ const sampleItems: Item[] = [
 const EcommerceProductsCard = () => {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
-      <div>
+      <div className="pb-16">
         
-          <img src="/logo-lag2.png" className="w-full max-w-5xl mx-auto pt-16" alt="logo" />
+          <img src="/logo-lag2.png" className="w-full max-w-6xl mx-auto pt-16" alt="logo" />
           <img src="/product.card-logo.png" className="w-[60%] mx-auto pb-8" alt="logo" />
       </div>
       <div>

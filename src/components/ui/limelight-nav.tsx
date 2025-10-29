@@ -83,7 +83,7 @@ export const LimelightNav = ({
             aria-label={label}
           >
             {cloneElement(icon, {
-              className: `w-6 h-6 transition-opacity duration-100 ease-in-out ${
+              className: `w-8 h-8 transition-opacity duration-100 ease-in-out ${
                 activeIndex === index ? 'opacity-100' : 'opacity-40'
               } ${icon.props.className || ''} ${iconClassName || ''}`,
             })}

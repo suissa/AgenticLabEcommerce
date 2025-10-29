@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useCallback, useMemo } from "react";
-import { ChevronLeft, ChevronRight, Play, Pause } from "lucide-react";
+import { ChevronLeft, ChevronRight, Play, Pause, TabletSmartphone, Monitor } from "lucide-react";
 import { Button } from "@/components/Atoms/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/Atoms/select";
 import { CarouselCard } from "./CarouselCard";
@@ -38,12 +38,15 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [itemsPerPage, setItemsPerPage] = useState(1);
+  const [isMobileView, setIsMobileView] = useState(false);
 
   const animationConfig = useMemo(() => (animations as unknown)[animation], [animation]);
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth >= 1024) {
+      if (isMobileView) {
+        setItemsPerPage(1);
+      } else if (window.innerWidth >= 1024) {
         setItemsPerPage(3);
       } else if (window.innerWidth >= 768) {
         setItemsPerPage(2);
@@ -54,7 +57,7 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
     handleResize();
     window.addEventListener("resize", handleResize);
     return () => window.removeEventListener("resize", handleResize);
-  }, []);
+  }, [isMobileView]);
 
   const totalPages = Math.ceil(items.length / itemsPerPage);
 
@@ -136,7 +139,7 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
         </p>
       </div> */}
 
-      <div className="flex justify-center">
+      <div className="flex justify-center items-center gap-4">
         <Select value={animation} onValueChange={(value) => setAnimation(value as AnimationKey)}>
           <SelectTrigger className="w-[200px]">
             <SelectValue placeholder="Selecione animação" />
@@ -167,6 +170,16 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
             <SelectItem value="heartBeat">heartBeat</SelectItem>
           </SelectContent>
         </Select>
+        
+        <Button
+          variant="outline"
+          size="icon"
+          onClick={() => setIsMobileView(!isMobileView)}
+          className="transition-all duration-300 hover:scale-110 h-24 w-24 !bg-transparent border-0"
+          title={isMobileView ? "Modo Desktop" : "Modo Mobile"}
+        >
+          {isMobileView ? <Monitor className="!h-12 !w-12 text-blue-400" /> : <TabletSmartphone className="!h-12 !w-12 text-blue-400" />}
+        </Button>
       </div>
 
       <div
@@ -181,13 +194,13 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
           key={currentIndex}
           className={`w-full h-full transition-all duration-500 ease-in-out [transform-style:preserve-3d] ${animationClasses}`}
         >
-          <div className="flex gap-4 w-full h-full">
+          <div className={`flex gap-4 w-full h-full ${isMobileView ? 'flex-col items-center' : 'flex-row'}`}>
             {visibleItems.map((item, index) => {
               const globalIndex = startIndex + index;
               return (
                 <div
                   key={item.id}
-                  className="w-full h-full cursor-pointer flex-1"
+                  className={`h-full cursor-pointer ${isMobileView ? 'w-[80%] max-w-sm' : 'w-full flex-1'}`}
                   onMouseEnter={() => setHoveredIndex(globalIndex)}
                   onClick={() => handleItemClick(item, globalIndex)}
                 >

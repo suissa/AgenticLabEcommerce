@@ -1,12 +1,12 @@
 import { LimelightNav } from "@/components/ui/limelight-nav";
-import { Home, Bookmark, PlusCircle, User, Settings } from 'lucide-react';
+import { Home, TypeOutline, Play, Bot, MessageSquareMore, CaseSensitive, Headphones } from 'lucide-react';
 
 const customNavItems = [
   { id: 'home', icon: <Home />, label: 'Home', onClick: () => console.log('Home Clicked!') },
-  { id: 'bookmark', icon: <Bookmark />, label: 'Bookmarks', onClick: () => console.log('Bookmark Clicked!') },
-  { id: 'add', icon: <PlusCircle />, label: 'Add New', onClick: () => console.log('Add Clicked!') },
-  { id: 'profile', icon: <User />, label: 'Profile', onClick: () => console.log('Profile Clicked!') },
-  { id: 'settings', icon: <Settings />, label: 'Settings', onClick: () => console.log('Settings Clicked!') },
+  { id: 'bookmark', icon: <TypeOutline />, label: 'Bookmarks', onClick: () => console.log('Bookmark Clicked!') },
+  { id: 'add', icon: <Headphones />, label: 'Add New', onClick: () => console.log('Add Clicked!') },
+  { id: 'profile', icon: <Play />, label: 'Profile', onClick: () => console.log('Profile Clicked!') },
+  { id: 'aichat', icon: <MessageSquareMore />, label: 'MessageSquare', onClick: () => console.log('AI Chat Clicked!') },
 ];
 
 const Customized = () => {
