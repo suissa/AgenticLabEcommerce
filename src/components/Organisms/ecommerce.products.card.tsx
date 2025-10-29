@@ -17,7 +17,8 @@ const EcommerceProductsCard = () => {
     <div className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
       <div>
         
-          <img src="/logo-lag2.png" className="w-full max-w-5xl mx-auto py-16" alt="logo" />
+          <img src="/logo-lag2.png" className="w-full max-w-5xl mx-auto pt-16" alt="logo" />
+          <img src="/product.card-logo.png" className="w-[60%] mx-auto pb-8" alt="logo" />
       </div>
       <div>
         

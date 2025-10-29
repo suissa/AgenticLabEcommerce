@@ -17,6 +17,7 @@ const Index = () => {
       <div className="w-[90%]">
         
           <img src="/logo-motion.png" alt="logo" />
+          <img src="/product.card-logo.png" className="w-full mx-auto py-16" alt="logo" />
       </div>
       <div className="w-[90%]">
         
