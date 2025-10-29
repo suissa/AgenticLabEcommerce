@@ -14,7 +14,7 @@ const sampleItems: Item[] = [
 
 const EcommerceProductsCard = () => {
   return (
-    <div  className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
+    <div className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
       <div>
         
           <img src="/logo-motion.png" alt="logo" />
@@ -27,7 +27,11 @@ const EcommerceProductsCard = () => {
           <AnimatedCarousel items={sampleItems} />
         </div>
       </div>
-      <Customized />
+      
+      {/* Footer */}
+      <footer className="w-full mt-auto">
+        <Customized />
+      </footer>
     </div>
   );
 };
