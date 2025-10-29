@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*", "./src/components/*", "./src/pages/*", "./src/lib/*", "./src/components/Organisms/*", "./src/components/Atoms/*", "./src/components/Molecules/*", "./src/components/Organisms/*", "./src/components/Atoms/*", "./src/components/Molecules/*"]
+    }
+  }
+}
