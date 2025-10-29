@@ -18,18 +18,18 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 43%;
 
-    /* Primary Pink #00dcff */
-    --primary: 344 81% 48%;
+    /* Primary Blue #0066cc */
+    --primary: 210 100% 40%;
     --primary-foreground: 0 0% 100%;
 
-    /* Secondary Gray #6e7070 */
-    --secondary: 180 1% 44%;
+    /* Secondary Blue Gray #4a5568 */
+    --secondary: 215 16% 47%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 45%;
 
-    --accent: 344 78% 47%;
+    --accent: 210 100% 45%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
