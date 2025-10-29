@@ -22,7 +22,7 @@ const Index = () => {
         
         <div>
         </div>
-        <div className="w-full max-w-5xl mx-auto">
+        <div className="w-full  mx-auto">
           <AnimatedCarousel items={sampleItems} />
         </div>
       </div>

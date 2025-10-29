@@ -17,19 +17,19 @@ const EcommerceProductsCard = () => {
     <div className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
       <div>
         
-          <img src="/logo-motion.png" alt="logo" />
+          <img src="/logo-lag2.png" className="w-full max-w-5xl mx-auto py-16" alt="logo" />
       </div>
       <div>
         
       <div className="relative">
         </div>
-        <div className="w-full max-w-5xl mx-auto">
+        <div className="w-full mx-auto">
           <AnimatedCarousel items={sampleItems} />
         </div>
       </div>
       
       {/* Footer */}
-      <footer className="w-full mt-auto">
+      <footer className="w-full mt-auto flex justify-center">
         <Customized />
       </footer>
     </div>

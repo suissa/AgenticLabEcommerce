@@ -126,7 +126,7 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
     ];
 
   return (
-    <div className="w-full max-w-5xl mx-auto flex flex-col space-y-6">
+    <div className="w-full mx-auto flex flex-col space-y-6">
       {/* <div className="text-center max-w-4xl mx-auto">
          <p className="text-2xl font-semibold text-gray-300 py-8">
         <p>
@@ -170,7 +170,7 @@ export const AnimatedCarousel: React.FC<AnimatedCarouselProps> = ({
       </div>
 
       <div
-        className="relative h-64 [perspective:1000px]"
+        className="relative"
         onMouseEnter={() => setIsHovering(true)}
         onMouseLeave={() => {
           setIsHovering(false);
