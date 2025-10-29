@@ -13,16 +13,16 @@ const sampleItems: Item[] = [
 
 const Index = () => {
   return (
-    <div  className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f] p-4">
-      <div>
+    <div className="min-h-screen flex flex-col items-center justify-center bg-[#0c1e2f]">
+      <div className="w-[90%]">
         
           <img src="/logo-motion.png" alt="logo" />
       </div>
-      <div>
+      <div className="w-[90%]">
         
         <div>
         </div>
-        <div className="w-[90%] mx-auto">
+        <div className="w-full mx-auto">
           <AnimatedCarousel items={sampleItems} />
         </div>
       </div>
