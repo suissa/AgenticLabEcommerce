@@ -45,8 +45,8 @@ const App = () => {
           )}
           {splashComplete && (
             <Routes>
-              {/* <Route path="/" element={<Index />} /> */}
-              <Route path="/" element={<EcommerceProductsCard />} />
+              <Route path="/" element={<Index />} />
+              <Route path="/product.card" element={<EcommerceProductsCard />} />
               <Route path="/dashboard" element={<Dashboard />} />
               <Route path="/voice-cloning" element={<VoiceCloning />} />
               <Route path="/responses" element={<Responses />} />

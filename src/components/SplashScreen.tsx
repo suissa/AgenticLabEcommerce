@@ -37,23 +37,23 @@ export const SplashScreen = ({ onComplete }: SplashScreenProps) => {
         >
           <div className="p-4 flex justify-center items-center w-full">
           
-          <div className="relative w-full max-w-[60vw] h-auto group/logo cursor-pointer">
+          <div className="w-[50%] mx-auto relative w-full max-w-[600px] h-auto group/logo cursor-pointer">
 
             {/* SÍMBOLO DE TRÁS */}
             <img
-              src="/logo-tras-colorido2.png"
-              className="block mx-auto absolute inset-0 w-auto h-auto object-contain transition-all duration-700 group-hover/logo:scale-[2.0] group-hover/logo:blur-[40px] group-hover/logo:opacity-0 z-0"
+              src="/logo-tras-colorido5.png"
+              className="block mx-auto absolute inset-0 w-auto h-auto object-contain transition-all duration-300 group-hover/logo:scale-[2] group-hover/logo:blur-[40px] group-hover/logo:brightness-[350%] group-hover/logo:opacity-[0.5]   z-0"
               alt="Símbolo de fundo"
             />
 
             {/* SÍMBOLO DA FRENTE (fixo) */}
             <img
-              src="/logo-frente-colorido2.png"
-              className="block mx-auto relative w-auto h-auto object-contain z-10 group-hover/logo:scale-150 transition-all duration-300 group-hover/logo:filter group-hover/logo:brightness-150"
+              src="/logo-frente-colorido5.png"
+              className="block mx-auto relative w-auto h-auto object-contain z-10 group-hover/logo:scale-[2] transition-all duration-300 group-hover/logo:filter group-hover/logo:brightness-150 group-hover/logo:translate-y-[100px] "
               alt="Símbolo principal"
             />
 
-            <img src="/logo-texto-colorido2.png" className="block mx-auto absolute w-auto h-auto inset-0 object-contain transition-all duration-300 group-hover/logo:scale-[0.5] group-hover/logo:opacity-0 z-0" alt="Símbolo de fundo" />
+            <img src="/logo-texto-colorido5.png" className="block mx-auto absolute w-auto h-auto inset-0 object-contain transition-all duration-700 group-hover/logo:brightness-150 group-hover/logo:scale-[0.5] group-hover/logo:opacity-[0.2] z-0" alt="Símbolo de fundo" />
           </div>
         </div>
           {/* Botão ENTRAR */}
