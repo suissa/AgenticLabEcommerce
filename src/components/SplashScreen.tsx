@@ -58,10 +58,11 @@ export const SplashScreen = ({ onComplete }: SplashScreenProps) => {
         </div>
           {/* Botão ENTRAR */}
           <motion.button
-            whileHover={{ scale: 1.50 }}
-            whileTap={{ scale: 0.95 }}
+            whileHover={{ scale: 0.5 }}
+            whileTap={{ scale: 0.5 }}
+            transition={{ duration: 0.3 }}
             onClick={handleEnterClick}
-            className="mt-16 px-8 py-3 opacity-[0.6] bg-transparent hover:opacity-100 hover:bg-[#f7436f] text-white bg-transparent text-5xl font-bold hover:scale-150 rounded-lg shadow-lg transition-colors duration-1200"
+            className="mt-16 px-8 py-3 font-napoli-bold opacity-[0.6] bg-transparent hover:opacity-100 hover:bg-gradient-to-b from-[#97d5ff] to-[#0066cc] text-blue-800 bg-transparent text-5xl font-bold rounded-lg shadow-lg transition-colors "
           >
             ENTRAR
           </motion.button>
